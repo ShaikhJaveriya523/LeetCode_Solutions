@@ -415,6 +415,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3475-dna-pattern-recognition](https://github.com/ShaikhJaveriya523/LeetCode_Solutions/tree/master/3475-dna-pattern-recognition) |
 | [3497-analyze-subscription-conversion](https://github.com/ShaikhJaveriya523/LeetCode_Solutions/tree/master/3497-analyze-subscription-conversion) |
 | [3580-find-consistently-improving-employees](https://github.com/ShaikhJaveriya523/LeetCode_Solutions/tree/master/3580-find-consistently-improving-employees) |
+| [3586-find-covid-recovery-patients](https://github.com/ShaikhJaveriya523/LeetCode_Solutions/tree/master/3586-find-covid-recovery-patients) |
 ## String Matching
 |  |
 | ------- |
