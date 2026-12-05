@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0083-remove-duplicates-from-sorted-list](https://github.com/ShaikhJaveriya523/LeetCode_Solutions/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0086-partition-list](https://github.com/ShaikhJaveriya523/LeetCode_Solutions/tree/master/0086-partition-list) |
 | [0092-reverse-linked-list-ii](https://github.com/ShaikhJaveriya523/LeetCode_Solutions/tree/master/0092-reverse-linked-list-ii) |
+| [0114-flatten-binary-tree-to-linked-list](https://github.com/ShaikhJaveriya523/LeetCode_Solutions/tree/master/0114-flatten-binary-tree-to-linked-list) |
 ## Math
 |  |
 | ------- |
@@ -328,6 +329,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0071-simplify-path](https://github.com/ShaikhJaveriya523/LeetCode_Solutions/tree/master/0071-simplify-path) |
 | [0084-largest-rectangle-in-histogram](https://github.com/ShaikhJaveriya523/LeetCode_Solutions/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/ShaikhJaveriya523/LeetCode_Solutions/tree/master/0085-maximal-rectangle) |
+| [0114-flatten-binary-tree-to-linked-list](https://github.com/ShaikhJaveriya523/LeetCode_Solutions/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0678-valid-parenthesis-string](https://github.com/ShaikhJaveriya523/LeetCode_Solutions/tree/master/0678-valid-parenthesis-string) |
 | [0856-score-of-parentheses](https://github.com/ShaikhJaveriya523/LeetCode_Solutions/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/ShaikhJaveriya523/LeetCode_Solutions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
@@ -448,6 +450,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0110-balanced-binary-tree](https://github.com/ShaikhJaveriya523/LeetCode_Solutions/tree/master/0110-balanced-binary-tree) |
 | [0112-path-sum](https://github.com/ShaikhJaveriya523/LeetCode_Solutions/tree/master/0112-path-sum) |
 | [0113-path-sum-ii](https://github.com/ShaikhJaveriya523/LeetCode_Solutions/tree/master/0113-path-sum-ii) |
+| [0114-flatten-binary-tree-to-linked-list](https://github.com/ShaikhJaveriya523/LeetCode_Solutions/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/ShaikhJaveriya523/LeetCode_Solutions/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/ShaikhJaveriya523/LeetCode_Solutions/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/ShaikhJaveriya523/LeetCode_Solutions/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -460,6 +463,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0110-balanced-binary-tree](https://github.com/ShaikhJaveriya523/LeetCode_Solutions/tree/master/0110-balanced-binary-tree) |
 | [0112-path-sum](https://github.com/ShaikhJaveriya523/LeetCode_Solutions/tree/master/0112-path-sum) |
 | [0113-path-sum-ii](https://github.com/ShaikhJaveriya523/LeetCode_Solutions/tree/master/0113-path-sum-ii) |
+| [0114-flatten-binary-tree-to-linked-list](https://github.com/ShaikhJaveriya523/LeetCode_Solutions/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [1202-smallest-string-with-swaps](https://github.com/ShaikhJaveriya523/LeetCode_Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/ShaikhJaveriya523/LeetCode_Solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/ShaikhJaveriya523/LeetCode_Solutions/tree/master/1254-number-of-closed-islands) |
@@ -477,6 +481,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0110-balanced-binary-tree](https://github.com/ShaikhJaveriya523/LeetCode_Solutions/tree/master/0110-balanced-binary-tree) |
 | [0112-path-sum](https://github.com/ShaikhJaveriya523/LeetCode_Solutions/tree/master/0112-path-sum) |
 | [0113-path-sum-ii](https://github.com/ShaikhJaveriya523/LeetCode_Solutions/tree/master/0113-path-sum-ii) |
+| [0114-flatten-binary-tree-to-linked-list](https://github.com/ShaikhJaveriya523/LeetCode_Solutions/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/ShaikhJaveriya523/LeetCode_Solutions/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/ShaikhJaveriya523/LeetCode_Solutions/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Matrix
